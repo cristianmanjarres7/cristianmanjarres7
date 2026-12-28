@@ -1,54 +1,50 @@
-# 👋 Hi, I'm Cristian
+# 👋 Hi, I'm Cristian Manjarrés
 
-I am a programming student at **UTN FRGP**, currently learning Python and building a strong foundation in programming.
-
-I am still at the beginning of my journey, so my main focus is to practice, understand the fundamentals and improve step by step.
-
----
-
-## 🎓 Currently studying
-
-**Tecnicatura Universitaria en Programación**  
-**UTN - Facultad Regional General Pacheco**
-
-At the moment I am learning about:
-
-- Python fundamentals
-- Programming logic
-- Sequential structures
-- Conditional structures
-- Repetitive structures
-- Functions
-- Git and GitHub
+**Python Developer** focused on **data extraction, web scraping, automation, and structured data APIs**.  
+Currently studying **Programming at UTN (FRGP)** while combining almost **10 years of corporate operations & data management experience (SAP Logon)** with shipping my own production software.
 
 ---
 
-## 🚀 What I'm working on
+### 🚀 Featured Project: [Austral Data](https://austral-data.github.io)
 
-- Practicing Python with exercises and practical assignments
-- Improving my problem-solving skills
-- Learning how to use Git and GitHub
-- Building small projects as I learn
-- Slowly developing my personal project: **Lumina**
+I'm the creator of **Austral Data**, a suite of lightweight HTTP real estate scrapers and structured data APIs for Latin America on **Apify Store**.
 
----
+- ⚡ **Pure HTTP + Chrome TLS fingerprinting** — core Actors run on **256 MB RAM** (no heavy Playwright/Puppeteer overhead).
+- 📊 **Analysis-ready schemas** — normalized currencies (`USD`, `ARS`, `MXN`, `BRL`, `UF/CLP`), `expensas`/`condomínio`, covered vs. total m², and auto-calculated `price_per_m2`.
+- 🔌 **Built for pipelines & AI** — ready for JSON/CSV/Excel, Python, REST API, **n8n**, **Make**, **Zapier**, and **MCP AI agents**.
 
-## ✨ Lumina
+| Scraper | Market | Link |
+| :--- | :--- | :--- |
+| **Zonaprop Real Estate Scraper** | 🇦🇷 Argentina | [Run on Apify ↗](https://apify.com/austral_data/zonaprop-real-estate-scraper) |
+| **Argenprop Scraper** | 🇦🇷 Argentina | [Run on Apify ↗](https://apify.com/austral_data/argenprop-scraper) |
+| **Inmuebles24 Real Estate Scraper** | 🇲🇽 Mexico | [Run on Apify ↗](https://apify.com/austral_data/inmuebles24-real-estate-scraper) |
+| **Imovelweb Real Estate Scraper** | 🇧🇷 Brazil | [Run on Apify ↗](https://apify.com/austral_data/imovelweb-real-estate-scraper) |
+| **Mercado Libre & PortalInmobiliario** | 🇦🇷 🇲🇽 🇨🇱 Multi-country | [Run on Apify ↗](https://apify.com/austral_data/mercadolibre-real-estate-scraper) |
 
-**Lumina** is a personal AI project that I would like to develop in the future as my programming knowledge grows.
-
-For now, it is mainly an idea and a motivation to keep learning.
-
----
-
-## 🎯 My goal
-
-My goal is to become a better programmer, build a solid foundation and, in the future, continue learning about **Artificial Intelligence**.
-
-I know I still have a lot to learn, so I'm focusing on progressing one step at a time.
+🌐 **Website:** [austral-data.github.io](https://austral-data.github.io) · 🏪 **Apify Store:** [apify.com/austral_data](https://apify.com/austral_data) · 🏢 **GitHub Org:** [@austral-data](https://github.com/austral-data)
 
 ---
 
-## 🧠 Mindset
+### 🛠️ Tech Stack & Focus
 
-> “I’m not just learning to code — I’m learning to build.”
+- **Languages & Core:** Python, HTTP/TLS Scraping, Structured Data Modeling, HTML/CSS/JS
+- **Platforms & Tools:** Apify, Git & GitHub, GitHub Pages, Linux
+- **Automation & AI:** n8n, Make, REST APIs, MCP (Model Context Protocol) for AI Agents
+- **Data & Operations Background:** Reporting, data quality control, corporate workflows (SAP Logon)
+
+---
+
+### 🎓 Education & Direction
+
+- **Tecnicatura Universitaria en Programación** — Universidad Tecnológica Nacional (UTN - FRGP)
+- Focused on deepening my skills in **Python, Data Engineering, and Artificial Intelligence**.
+
+---
+
+### 📫 Let's Connect
+
+- **LinkedIn:** [linkedin.com/in/cristian-manjarres](https://www.linkedin.com/in/cristian-manjarres/)
+- **Email (custom scrapers & collaborations):** [cristianmanjarres7@gmail.com](mailto:cristianmanjarres7@gmail.com)
+- **Austral Data:** [austral-data.github.io](https://austral-data.github.io)
+
+> *“I’m not just learning to code — I’m learning to build.”*
